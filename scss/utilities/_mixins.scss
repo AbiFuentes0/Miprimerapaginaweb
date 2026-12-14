@@ -1,0 +1,32 @@
+@use "variables" as *;
+
+// Contenedores Flexbox
+
+@mixin flex($direccion: column, $espaciado: $espacio-md) {
+    display: flex;
+    flex-direction: $direccion;
+    gap: $espaciado;
+}
+
+// Tipografía de títulos
+
+@mixin titulo($tamano) {
+    font-family: $fuente-titulos;
+    font-size: $tamano;
+    font-weight: $peso-normal;
+    color: $color-primario;
+}
+
+// Estado focus
+
+@mixin focus-visible {
+    outline: $grosor-focus solid $color-primario;
+}
+
+// Media Query para computadoras
+
+@mixin desktop {
+    @media (min-width: $desktop) {
+        @content;
+    }
+}
