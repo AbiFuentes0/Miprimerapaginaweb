@@ -12,6 +12,9 @@ Mi objetivo es aplicar los conocimientos adquiridos durante el curso y desarroll
 
 - HTML
 - CSS3
+- SCSS (Sass)
+- Node-js y npm
+- Dart Sass
 - FlexBox
 - CSS Grid
 - Bootstrap 5
@@ -36,7 +39,31 @@ Mi objetivo es aplicar los conocimientos adquiridos durante el curso y desarroll
 - Cards de Bootstrap.
 - Control de versiones mediante commits y ramas de trabajo.
 - Publicación mediante GitHub Pages.
+- Arquitectura SCSS organizada mediante partials.
+- Variables y mixins reutilizables.
+- Uso de nesting y del operador &.
+- Compilación de estilos mediante Dart Sass.
+- Archivo maestro main.scss con la directiva @use.
 
+## Compilación de SCSS:
+
+Para modificar los estilos del sitio, se debe trabajar
+sobre los archivos de la carpeta scss.
+
+### Instalar Sass:
+
+```bash
+npm.cmd install -g sass
+```
+
+### Compilar los estilos:
+
+```bash
+sass.cmd --no-source-map scss/main.scss styles/style.css
+```
+
+El archivo style.css se genera automáticamente y no
+debe modificarse de forma manual.
 ## Autora:
 
 Abi Fuentes - Community Manager y estudiante de Desarrollo Web.
