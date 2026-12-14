@@ -1,0 +1,30 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// Botones de Proyectos
+
+.proyectos {
+    .btn-primary {
+        background-color: $color-primario;
+        color: $color-fondo;
+        border: $grosor-borde solid $color-primario;
+        border-radius: $radio-boton;
+        transition: color $duracion-transicion,
+                    background-color $duracion-transicion;
+
+        &:hover {
+            background-color: $color-fondo;
+            color: $color-primario;
+        }
+
+        &:focus {
+            @include focus-visible;
+            outline-offset: $distancia-focus;
+        }
+
+        &:active {
+            background-color: $color-secundario;
+            color: $color-fondo;
+        }
+    }
+}

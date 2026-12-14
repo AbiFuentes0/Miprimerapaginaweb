@@ -1,0 +1,40 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// Footer
+
+footer {
+    @include flex(column, $espacio-md);
+    justify-content: center;
+    align-items: center;
+    padding: $espacio-md;
+    background-color: $color-superficie;
+
+    ul {
+        @include flex(row, $espacio-md);
+        align-items: center;
+    }
+
+    @include desktop {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: $espacio-md 50px;
+    }
+}
+
+// Iconos de redes sociales
+
+.rrss {
+    width: $tamano-rrss;
+    height: $tamano-rrss;
+    object-fit: contain;
+    transition: opacity $duracion-transicion;
+
+    &:hover {
+        opacity: $opacidad-media;
+    }
+
+    &:active {
+        opacity: $opacidad-baja;
+    }
+}

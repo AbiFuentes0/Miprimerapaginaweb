@@ -1,0 +1,25 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// Card de Proyectos
+
+.proyectos {
+    .card {
+        width: $ancho-completo;
+        max-width: $ancho-maximo-imagen;
+        margin: 0 auto;
+        background-color: $color-fondo;
+        border: $grosor-borde solid $color-primario;
+        color: $color-texto;
+        transition: border-color $duracion-transicion;
+
+        &:hover,
+        &:focus-within {
+            border-color: $color-secundario;
+        }
+    }
+
+    .card-title {
+        @include titulo($texto-subtitulo);
+    }
+}
