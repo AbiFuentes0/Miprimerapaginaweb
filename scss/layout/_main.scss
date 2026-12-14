@@ -1,0 +1,128 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// Contenedor principal
+
+main {
+    @include flex(column, $espacio-md);
+    padding: $espacio-sm;
+
+    // Secciones de contenido
+
+    > section,
+    > article {
+        @include flex(column, $espacio-sm);
+        padding: $espacio-md;
+        background-color: $color-superficie;
+        border-radius: $radio-seccion;
+    }
+
+    @include desktop {
+        gap: $espacio-xl;
+        padding: $espacio-md;
+
+        > section,
+        > article {
+            padding: $espacio-lg;
+        }
+    }
+}
+
+// CSS Grid - Página de inicio
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "presentacion"
+        "sobre-pagina"
+        "aprendizaje"
+        "gatitos"
+        "experiencia";
+    gap: $espacio-md;
+
+    @include desktop {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "presentacion presentacion"
+            "sobre-pagina aprendizaje"
+            "gatitos experiencia";
+        gap: $espacio-xl;
+    }
+}
+
+.presentacion {
+    grid-area: presentacion;
+}
+
+.sobre-pagina {
+    grid-area: sobre-pagina;
+}
+
+.aprendizaje {
+    grid-area: aprendizaje;
+}
+
+.gatitos {
+    grid-area: gatitos;
+}
+
+.experiencia {
+    grid-area: experiencia;
+}
+
+// CSS Grid - Sobre Mí
+
+.sobre-mi-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "biografia"
+        "sobre-mi"
+        "intereses"
+        "supervisores";
+    gap: $espacio-md;
+
+    @include desktop {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "biografia biografia"
+            "sobre-mi intereses"
+            "supervisores supervisores";
+        gap: $espacio-xl;
+    }
+}
+
+.biografia {
+    grid-area: biografia;
+}
+
+.sobre-mi {
+    grid-area: sobre-mi;
+}
+
+.intereses {
+    grid-area: intereses;
+}
+
+.supervisores {
+    grid-area: supervisores;
+}
+
+// Imágenes y descripción
+
+figure {
+    @include flex(column, $espacio-sm);
+    align-items: center;
+}
+
+figcaption {
+    text-align: center;
+}
+
+// Redes de contacto
+
+.redes-contacto {
+    @include flex(row, $espacio-md);
+    flex-wrap: wrap;
+}

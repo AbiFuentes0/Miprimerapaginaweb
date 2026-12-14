@@ -1,0 +1,65 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// Reset global
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// Paleta de colores
+
+:root {
+    --primary-color: #{$color-primario};
+    --text-color: #{$color-texto};
+    --background-color: #{$color-fondo};
+    --secondary-color: #{$color-secundario};
+}
+
+// Estilos generales
+
+.page {
+    background-color: $color-fondo;
+    font-family: $fuente-principal;
+    font-size: $texto-base;
+    font-weight: $peso-normal;
+    color: $color-texto;
+}
+
+// Links
+
+.link {
+    color: $color-primario;
+    text-decoration: none;
+    transition: color $duracion-transicion,
+                background-color $duracion-transicion;
+
+    &:hover {
+        color: $color-secundario;
+    }
+
+    &:focus {
+        @include focus-visible;
+    }
+
+    &:active {
+        color: $color-fondo;
+        background-color: $color-primario;
+    }
+}
+
+// Listas
+
+.list {
+    list-style: none;
+}
+
+// Imágenes
+
+.imagen {
+    width: $ancho-completo;
+    max-width: $ancho-maximo-imagen;
+    height: auto;
+}

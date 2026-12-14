@@ -1,0 +1,65 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// Carousel Gatitos
+
+#carouselGatitos {
+    width: $ancho-completo;
+    max-width: $ancho-maximo-imagen;
+
+    .carousel-indicators {
+        button {
+            background-color: $color-primario;
+            width: $tamano-indicador;
+            height: $tamano-indicador;
+            border: none;
+            border-radius: $radio-circular;
+            transition: background-color $duracion-transicion,
+                        opacity $duracion-transicion;
+
+            &:hover {
+                opacity: $opacidad-normal;
+            }
+
+            &:focus {
+                @include focus-visible;
+                outline-offset: $distancia-focus;
+            }
+
+            &:active {
+                background-color: $color-fondo;
+            }
+        }
+    }
+}
+
+// Imágenes del carrusel
+
+.carousel-item {
+    img {
+        width: $ancho-completo;
+        height: auto;
+        display: block;
+    }
+}
+
+// Controles del carrusel
+
+.carousel-control-prev,
+.carousel-control-next {
+    opacity: $opacidad-media;
+    transition: opacity $duracion-transicion;
+
+    &:hover {
+        opacity: $opacidad-normal;
+    }
+
+    &:focus {
+        opacity: $opacidad-normal;
+        @include focus-visible;
+    }
+
+    &:active {
+        opacity: $opacidad-baja;
+    }
+}

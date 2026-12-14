@@ -1,0 +1,55 @@
+// Paleta de colores
+
+$color-primario: #9D174D;
+$color-texto: #8C4966;
+$color-fondo: #FADADD;
+$color-secundario: #A83265;
+$color-header: #C9859D;
+$color-superficie: #fff5f6;
+
+// Tipografías
+
+$fuente-principal: 'Nunito', sans-serif;
+$fuente-titulos: 'Parisienne', sans-serif;
+
+$texto-base: 16px;
+$texto-titulo: 38px;
+$texto-subtitulo: 28px;
+$peso-normal: 400;
+
+// Espaciados
+
+$espacio-xs: 10px;
+$espacio-sm: 15px;
+$espacio-md: 20px;
+$espacio-lg: 25px;
+$espacio-xl: 30px;
+
+// Bordes
+
+$radio-boton: 8px;
+$radio-seccion: 15px;
+$radio-circular: 50%;
+$grosor-borde: 1px;
+$grosor-focus: 2px;
+$distancia-focus: 3px;
+
+// Dimensiones
+
+$ancho-completo: 100%;
+$ancho-maximo-imagen: 580px;
+$altura-logo: 100px;
+$altura-logo-desktop: 15vh;
+$tamano-rrss: 32px;
+$tamano-indicador: 10px;
+
+// Transiciones y opacidades
+
+$duracion-transicion: 0.3s;
+$opacidad-normal: 1;
+$opacidad-media: 0.7;
+$opacidad-baja: 0.5;
+
+// Breakpoints
+
+$desktop: 1024px;

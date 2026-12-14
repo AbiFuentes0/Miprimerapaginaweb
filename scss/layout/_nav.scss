@@ -1,0 +1,43 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// Navbar de Bootstrap
+
+.navbar {
+    width: $ancho-completo;
+
+    .nav-link {
+        color: $color-primario;
+        border-radius: $radio-boton;
+        transition: color $duracion-transicion,
+                    background-color $duracion-transicion;
+
+        &:hover {
+            color: $color-fondo;
+        }
+
+        &:focus {
+            color: $color-primario;
+            background-color: $color-fondo;
+            @include focus-visible;
+        }
+
+        &:active {
+            background-color: $color-primario;
+            color: $color-fondo;
+        }
+    }
+}
+
+// Menú hamburguesa
+
+.navbar-toggler {
+
+    &:focus {
+        box-shadow: 0 0 0 $grosor-focus $color-primario;
+    }
+
+    &:active {
+        background-color: $color-secundario;
+    }
+}
