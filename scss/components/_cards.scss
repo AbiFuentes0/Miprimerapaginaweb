@@ -11,11 +11,15 @@
         background-color: $color-fondo;
         border: $grosor-borde solid $color-primario;
         color: $color-texto;
-        transition: border-color $duracion-transicion;
+        transition: border-color $duracion-transicion,
+        transform $duracion-transicion;
 
         &:hover,
         &:focus-within {
             border-color: $color-secundario;
+        }
+        &:hover {
+            transform: translateY($espacio-xs * -0.3);
         }
     }
 

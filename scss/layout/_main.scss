@@ -4,6 +4,10 @@
 // Contenedor principal
 
 main {
+    @include responsive($tablet) {
+        gap: $espacio-lg;
+        padding: $espacio-md;
+    }
     @include flex(column, $espacio-md);
     padding: $espacio-sm;
 
@@ -28,18 +32,35 @@ main {
     }
 }
 
+// Estructura base de Grid
+
+%grid-base {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-md;
+}
+
 // CSS Grid - Página de inicio
 
 .main-grid {
-    display: grid;
-    grid-template-columns: 1fr;
+    @extend %grid-base;
+
     grid-template-areas:
         "presentacion"
         "sobre-pagina"
         "aprendizaje"
         "gatitos"
         "experiencia";
-    gap: $espacio-md;
+
+    @include responsive($tablet) {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "presentacion presentacion"
+        "sobre-pagina aprendizaje"
+        "gatitos gatitos"
+        "experiencia experiencia";
+        gap: $espacio-lg;
+    }
 
     @include desktop {
         grid-template-columns: 1fr 1fr;
@@ -74,14 +95,22 @@ main {
 // CSS Grid - Sobre Mí
 
 .sobre-mi-grid {
-    display: grid;
-    grid-template-columns: 1fr;
+    @extend %grid-base;
+
     grid-template-areas:
         "biografia"
         "sobre-mi"
         "intereses"
         "supervisores";
-    gap: $espacio-md;
+
+    @include responsive($tablet) {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "biografia biografia"
+        "sobre-mi intereses"
+        "supervisores supervisores";
+        gap: $espacio-lg;
+    }
 
     @include desktop {
         grid-template-columns: 1fr 1fr;
@@ -123,6 +152,18 @@ figcaption {
 // Redes de contacto
 
 .redes-contacto {
-    @include flex(row, $espacio-md);
+    @include flex(column, $espacio-md);
+    padding-left: 0;
     flex-wrap: wrap;
+
+    .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: $espacio-xs;
+    }
+
+    @include responsive($tablet) {
+        flex-direction: row;
+    }
 }

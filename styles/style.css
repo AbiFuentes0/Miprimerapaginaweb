@@ -103,6 +103,12 @@ header {
   background-color: #A83265;
 }
 
+@media (min-width: 768px) {
+  main {
+    gap: 25px;
+    padding: 20px;
+  }
+}
 main {
   display: flex;
   flex-direction: column;
@@ -129,11 +135,21 @@ main > article {
   }
 }
 
-.main-grid {
+.sobre-mi-grid, .main-grid {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas: "presentacion" "sobre-pagina" "aprendizaje" "gatitos" "experiencia";
   gap: 20px;
+}
+
+.main-grid {
+  grid-template-areas: "presentacion" "sobre-pagina" "aprendizaje" "gatitos" "experiencia";
+}
+@media (min-width: 768px) {
+  .main-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "presentacion presentacion" "sobre-pagina aprendizaje" "gatitos gatitos" "experiencia experiencia";
+    gap: 25px;
+  }
 }
 @media (min-width: 1024px) {
   .main-grid {
@@ -164,10 +180,14 @@ main > article {
 }
 
 .sobre-mi-grid {
-  display: grid;
-  grid-template-columns: 1fr;
   grid-template-areas: "biografia" "sobre-mi" "intereses" "supervisores";
-  gap: 20px;
+}
+@media (min-width: 768px) {
+  .sobre-mi-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "biografia biografia" "sobre-mi intereses" "supervisores supervisores";
+    gap: 25px;
+  }
 }
 @media (min-width: 1024px) {
   .sobre-mi-grid {
@@ -206,9 +226,21 @@ figcaption {
 
 .redes-contacto {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   gap: 20px;
+  padding-left: 0;
   flex-wrap: wrap;
+}
+.redes-contacto .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+@media (min-width: 768px) {
+  .redes-contacto {
+    flex-direction: row;
+  }
 }
 
 footer {
@@ -225,6 +257,14 @@ footer ul {
   flex-direction: row;
   gap: 20px;
   align-items: center;
+}
+@media (min-width: 768px) {
+  footer {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 25px;
+  }
 }
 @media (min-width: 1024px) {
   footer {
@@ -302,10 +342,13 @@ footer ul {
   background-color: #FADADD;
   border: 1px solid #9D174D;
   color: #8C4966;
-  transition: border-color 0.3s;
+  transition: border-color 0.3s, transform 0.3s;
 }
 .proyectos .card:hover, .proyectos .card:focus-within {
   border-color: #A83265;
+}
+.proyectos .card:hover {
+  transform: translateY(-3px);
 }
 .proyectos .card-title {
   font-family: "Parisienne", sans-serif;
@@ -314,22 +357,22 @@ footer ul {
   color: #9D174D;
 }
 
-.proyectos .btn-primary {
+.proyectos .btn-primary, .contacto-contenido .btn-primary {
   background-color: #9D174D;
   color: #FADADD;
   border: 1px solid #9D174D;
   border-radius: 8px;
   transition: color 0.3s, background-color 0.3s;
 }
-.proyectos .btn-primary:hover {
+.proyectos .btn-primary:hover, .contacto-contenido .btn-primary:hover {
   background-color: #FADADD;
   color: #9D174D;
 }
-.proyectos .btn-primary:focus {
+.proyectos .btn-primary:focus, .contacto-contenido .btn-primary:focus {
   outline: 2px solid #9D174D;
   outline-offset: 3px;
 }
-.proyectos .btn-primary:active {
+.proyectos .btn-primary:active, .contacto-contenido .btn-primary:active {
   background-color: #A83265;
   color: #FADADD;
 }
