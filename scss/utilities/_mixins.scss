@@ -30,3 +30,11 @@
         @content;
     }
 }
+
+// Media Queries
+
+@mixin responsive($media) {
+    @media (min-width: $media) {
+        @content;
+    }
+}

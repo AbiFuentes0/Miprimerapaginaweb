@@ -103,6 +103,12 @@ header {
   background-color: #A83265;
 }
 
+@media (min-width: 768px) {
+  main {
+    gap: 25px;
+    padding: 20px;
+  }
+}
 main {
   display: flex;
   flex-direction: column;
@@ -134,6 +140,13 @@ main > article {
   grid-template-columns: 1fr;
   grid-template-areas: "presentacion" "sobre-pagina" "aprendizaje" "gatitos" "experiencia";
   gap: 20px;
+}
+@media (min-width: 768px) {
+  .main-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "presentacion presentacion" "sobre-pagina aprendizaje" "gatitos gatitos" "experiencia experiencia";
+    gap: 25px;
+  }
 }
 @media (min-width: 1024px) {
   .main-grid {
@@ -168,6 +181,13 @@ main > article {
   grid-template-columns: 1fr;
   grid-template-areas: "biografia" "sobre-mi" "intereses" "supervisores";
   gap: 20px;
+}
+@media (min-width: 768px) {
+  .sobre-mi-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "biografia biografia" "sobre-mi intereses" "supervisores supervisores";
+    gap: 25px;
+  }
 }
 @media (min-width: 1024px) {
   .sobre-mi-grid {
@@ -225,6 +245,14 @@ footer ul {
   flex-direction: row;
   gap: 20px;
   align-items: center;
+}
+@media (min-width: 768px) {
+  footer {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 25px;
+  }
 }
 @media (min-width: 1024px) {
   footer {

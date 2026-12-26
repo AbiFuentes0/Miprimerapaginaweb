@@ -4,6 +4,10 @@
 // Contenedor principal
 
 main {
+    @include responsive($tablet) {
+        gap: $espacio-lg;
+        padding: $espacio-md;
+    }
     @include flex(column, $espacio-md);
     padding: $espacio-sm;
 
@@ -40,6 +44,16 @@ main {
         "gatitos"
         "experiencia";
     gap: $espacio-md;
+
+    @include responsive($tablet) {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "presentacion presentacion"
+        "sobre-pagina aprendizaje"
+        "gatitos gatitos"
+        "experiencia experiencia";
+        gap: $espacio-lg;
+    }
 
     @include desktop {
         grid-template-columns: 1fr 1fr;
@@ -82,6 +96,15 @@ main {
         "intereses"
         "supervisores";
     gap: $espacio-md;
+
+    @include responsive($tablet) {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "biografia biografia"
+        "sobre-mi intereses"
+        "supervisores supervisores";
+        gap: $espacio-lg;
+    }
 
     @include desktop {
         grid-template-columns: 1fr 1fr;
