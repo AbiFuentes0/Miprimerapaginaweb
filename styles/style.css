@@ -226,9 +226,21 @@ figcaption {
 
 .redes-contacto {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   gap: 20px;
+  padding-left: 0;
   flex-wrap: wrap;
+}
+.redes-contacto .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+@media (min-width: 768px) {
+  .redes-contacto {
+    flex-direction: row;
+  }
 }
 
 footer {
@@ -345,22 +357,22 @@ footer ul {
   color: #9D174D;
 }
 
-.proyectos .btn-primary {
+.proyectos .btn-primary, .contacto-contenido .btn-primary {
   background-color: #9D174D;
   color: #FADADD;
   border: 1px solid #9D174D;
   border-radius: 8px;
   transition: color 0.3s, background-color 0.3s;
 }
-.proyectos .btn-primary:hover {
+.proyectos .btn-primary:hover, .contacto-contenido .btn-primary:hover {
   background-color: #FADADD;
   color: #9D174D;
 }
-.proyectos .btn-primary:focus {
+.proyectos .btn-primary:focus, .contacto-contenido .btn-primary:focus {
   outline: 2px solid #9D174D;
   outline-offset: 3px;
 }
-.proyectos .btn-primary:active {
+.proyectos .btn-primary:active, .contacto-contenido .btn-primary:active {
   background-color: #A83265;
   color: #FADADD;
 }

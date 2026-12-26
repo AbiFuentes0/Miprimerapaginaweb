@@ -96,7 +96,7 @@ main {
 
 .sobre-mi-grid {
     @extend %grid-base;
-    
+
     grid-template-areas:
         "biografia"
         "sobre-mi"
@@ -152,6 +152,18 @@ figcaption {
 // Redes de contacto
 
 .redes-contacto {
-    @include flex(row, $espacio-md);
+    @include flex(column, $espacio-md);
+    padding-left: 0;
     flex-wrap: wrap;
+
+    .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: $espacio-xs;
+    }
+
+    @include responsive($tablet) {
+        flex-direction: row;
+    }
 }
