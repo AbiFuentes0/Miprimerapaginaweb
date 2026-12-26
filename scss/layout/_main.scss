@@ -32,18 +32,25 @@ main {
     }
 }
 
+// Estructura base de Grid
+
+%grid-base {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-md;
+}
+
 // CSS Grid - Página de inicio
 
 .main-grid {
-    display: grid;
-    grid-template-columns: 1fr;
+    @extend %grid-base;
+
     grid-template-areas:
         "presentacion"
         "sobre-pagina"
         "aprendizaje"
         "gatitos"
         "experiencia";
-    gap: $espacio-md;
 
     @include responsive($tablet) {
         grid-template-columns: 1fr 1fr;
@@ -88,14 +95,13 @@ main {
 // CSS Grid - Sobre Mí
 
 .sobre-mi-grid {
-    display: grid;
-    grid-template-columns: 1fr;
+    @extend %grid-base;
+    
     grid-template-areas:
         "biografia"
         "sobre-mi"
         "intereses"
         "supervisores";
-    gap: $espacio-md;
 
     @include responsive($tablet) {
         grid-template-columns: 1fr 1fr;
