@@ -4,10 +4,6 @@
 // Contenedor principal
 
 main {
-    @include responsive($tablet) {
-        gap: $espacio-lg;
-        padding: $espacio-md;
-    }
     @include flex(column, $espacio-md);
     padding: $espacio-sm;
 
@@ -19,7 +15,17 @@ main {
         padding: $espacio-md;
         background-color: $color-superficie;
         border-radius: $radio-seccion;
+        min-width: 0;
     }
+
+    // Tablet
+
+    @include responsive($tablet) {
+        gap: $espacio-lg;
+        padding: $espacio-md;
+    }
+
+    // Desktop
 
     @include desktop {
         gap: $espacio-xl;
