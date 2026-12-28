@@ -79,17 +79,19 @@ header {
   width: 100%;
 }
 .navbar .nav-link {
-  color: #9D174D;
+  color: #59102c;
   border-radius: 8px;
   transition: color 0.3s, background-color 0.3s;
 }
 .navbar .nav-link:hover {
   color: #FADADD;
+  background-color: #59102c;
 }
 .navbar .nav-link:focus {
-  color: #9D174D;
+  color: #59102c;
   background-color: #FADADD;
   outline: 2px solid #9D174D;
+  outline-color: #59102c;
 }
 .navbar .nav-link:active {
   background-color: #9D174D;
