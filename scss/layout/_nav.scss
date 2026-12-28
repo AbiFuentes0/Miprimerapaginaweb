@@ -7,19 +7,21 @@
     width: $ancho-completo;
 
     .nav-link {
-        color: $color-primario;
+        color: $color-nav;
         border-radius: $radio-boton;
         transition: color $duracion-transicion,
                     background-color $duracion-transicion;
 
         &:hover {
             color: $color-fondo;
+            background-color: $color-nav;
         }
 
         &:focus {
-            color: $color-primario;
+            color: $color-nav;
             background-color: $color-fondo;
             @include focus-visible;
+            outline-color: $color-nav;
         }
 
         &:active {
