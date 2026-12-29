@@ -4,9 +4,10 @@ Este proyecto forma parte del curso de Desarrollo web de Coder.
 
 Mi objetivo es aplicar los conocimientos adquiridos durante el curso y desarrollar mi primera web de forma exitosa.
 
-## Sitio Web:
+## Sitio web
 
-[Visitar mi página web](https://abifuentes0.github.io/Miprimerapaginaweb/)
+- [Vercel - Sitio en producción](https://miprimerapaginaweb-tau.vercel.app/index.html)
+- [GitHub Pages - Publicación alternativa](https://abifuentes0.github.io/Miprimerapaginaweb/)
 
 ## Herramientas y conocimientos usados:
 
@@ -44,6 +45,12 @@ Mi objetivo es aplicar los conocimientos adquiridos durante el curso y desarroll
 - Uso de nesting y del operador &.
 - Compilación de estilos mediante Dart Sass.
 - Archivo maestro main.scss con la directiva @use.
+- Reutilización de estilos mediante @extend.
+- Animaciones nativas mediante transiciones CSS.
+- Animaciones con Animate.css.
+- Optimización SEO on-page.
+- Accesibilidad mediante textos alternativos y contraste de colores.
+- Despliegue en producción mediante Vercel.
 
 ## Compilación de SCSS:
 
@@ -68,4 +75,4 @@ debe modificarse de forma manual.
 
 Abi Fuentes - Community Manager y estudiante de Desarrollo Web.
 
-Proyecto en desarrollo.
+Proyecto final del curso de Desarrollo Web de CoderHouse.
